@@ -1,0 +1,2 @@
+# blog-projem
+blog sayfam
