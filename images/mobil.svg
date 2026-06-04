@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500">
+  <rect width="900" height="500" fill="#e6f0fa"/>
+  <rect x="340" y="60" width="220" height="380" rx="28" fill="#2b6cb0"/>
+  <rect x="365" y="95" width="170" height="290" rx="10" fill="#ffffff"/>
+  <circle cx="450" cy="415" r="14" fill="#ffffff"/>
+  <rect x="395" y="135" width="110" height="18" rx="8" fill="#90cdf4"/>
+  <rect x="390" y="180" width="120" height="70" rx="10" fill="#bee3f8"/>
+  <rect x="390" y="270" width="120" height="70" rx="10" fill="#bee3f8"/>
+  <text x="450" y="465" text-anchor="middle" font-family="Arial" font-size="24" fill="#2b6cb0">Mobil Teknoloji</text>
+</svg>

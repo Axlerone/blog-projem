@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500">
+  <rect width="900" height="500" fill="#ebf8ff"/>
+  <path d="M450 65 L610 130 V245 C610 345 540 415 450 445 C360 415 290 345 290 245 V130 Z" fill="#2b6cb0"/>
+  <path d="M450 110 L560 155 V250 C560 320 510 370 450 395 C390 370 340 320 340 250 V155 Z" fill="#ffffff"/>
+  <rect x="405" y="230" width="90" height="80" rx="10" fill="#2b6cb0"/>
+  <path d="M425 230 V200 C425 165 475 165 475 200 V230" fill="none" stroke="#2b6cb0" stroke-width="18"/>
+  <text x="450" y="465" text-anchor="middle" font-family="Arial" font-size="24" fill="#2b6cb0">İnternet Güvenliği</text>
+</svg>

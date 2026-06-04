@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blogum</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="ust-alan">
+        <div class="ust-yazi">
+            <h1>Blogum</h1>
+            <p>Mobil teknolojiler, internet ve öğrenci hayatı hakkında basit bir blog sayfası.</p>
+            <button id="temaButonu">Koyu Tema</button>
+        </div>
+    </header>
+
+    <nav class="menu">
+        <a href="#anasayfa">Ana Sayfa</a>
+        <a href="#yazilar">Yazılar</a>
+        <a href="#hakkimda">Hakkımda</a>
+        <a href="#iletisim">İletişim</a>
+    </nav>
+
+    <main id="anasayfa" class="sayfa">
+        <section class="giris-kutusu">
+            <h2>Blog Sayfama Hoş Geldiniz</h2>
+            <p>Bu sayfayı ders projem için hazırladım. Mobil teknolojiler ve internet kullanımı hakkında da kısa yazılarla çeşitlendirdim.</p>
+        </section>
+
+        <section id="yazilar" class="kontrol-alani">
+            <input type="text" id="aramaKutusu" placeholder="Blog yazısı ara...">
+
+            <select id="kategoriSecimi">
+                <option value="hepsi">Tüm Kategoriler</option>
+                <option value="mobil">Mobil</option>
+                <option value="guvenlik">Güvenlik</option>
+                <option value="ogrenci">Öğrenci</option>
+            </select>
+        </section>
+
+        <p class="sayac">Gösterilen yazı sayısı: <span id="yaziSayisi">4</span></p>
+
+        <section class="blog-listesi">
+            <article class="blog-karti" data-kategori="mobil">
+                <img src="images/mobil.svg" alt="Mobil teknoloji görseli">
+                <div class="kart-icerik">
+                    <span class="kategori">Mobil</span>
+                    <h3>Mobil Teknolojiler Hayatımızı Nasıl Kolaylaştırıyor?</h3>
+                    <p>Akıllı telefonlar sayesinde iletişim, eğitim ve eğlence daha kolay hale gelmiştir.</p>
+                    <p class="devami gizli">Günümüzde öğrenciler ders notlarına, videolara ve çevrim içi kaynaklara telefonlarından hızlıca ulaşabilmektedir.</p>
+                    <button class="devamButonu">Devamını Oku</button>
+                </div>
+            </article>
+
+            <article class="blog-karti" data-kategori="guvenlik">
+                <img src="images/guvenlik.svg" alt="İnternet güvenliği görseli">
+                <div class="kart-icerik">
+                    <span class="kategori">Güvenlik</span>
+                    <h3>İnternette Güvenli Kalmak İçin Basit Öneriler</h3>
+                    <p>Güçlü şifreler kullanmak ve bilinmeyen bağlantılara tıklamamak önemlidir.</p>
+                    <p class="devami gizli">Ayrıca iki aşamalı doğrulama kullanmak hesapların daha güvenli olmasına yardımcı olur.</p>
+                    <button class="devamButonu">Devamını Oku</button>
+                </div>
+            </article>
+
+            <article class="blog-karti" data-kategori="ogrenci">
+                <img src="images/ders.svg" alt="Ders çalışma görseli">
+                <div class="kart-icerik">
+                    <span class="kategori">Öğrenci</span>
+                    <h3>Öğrenciler İçin Verimli Çalışma Tavsiyeleri</h3>
+                    <p>Ders çalışırken kısa molalar vermek ve plan yapmak verimi artırabilir.</p>
+                    <p class="devami gizli">Telefon bildirimlerini kapatmak da dikkatin daha az dağılmasını sağlar.</p>
+                    <button class="devamButonu">Devamını Oku</button>
+                </div>
+            </article>
+
+            <article class="blog-karti" data-kategori="mobil">
+                <img src="images/uygulama.svg" alt="Mobil uygulama görseli">
+                <div class="kart-icerik">
+                    <span class="kategori">Mobil</span>
+                    <h3>En Çok Kullanılan Mobil Uygulama Türleri</h3>
+                    <p>Sosyal medya, mesajlaşma, eğitim ve alışveriş uygulamaları sıkça kullanılmaktadır.</p>
+                    <p class="devami gizli">Mobil uygulamalar kullanıcıların birçok işlemi bilgisayara ihtiyaç duymadan yapmasını sağlar.</p>
+                    <button class="devamButonu">Devamını Oku</button>
+                </div>
+            </article>
+        </section>
+
+        <section id="hakkimda" class="bilgi-kutusu">
+            <h2>Hakkımda</h2>
+            <p>Bir Mobil Teknolojileri öğrencisi olarak ders projem için bu blog sayfasını yapmayı hedefledim. 21 yaşındayım ve öğrendiğim şeyleri üstüne ekleyerek gelişmeyi planlıyorum.</p>
+        </section>
+
+        <section id="iletisim" class="bilgi-kutusu">
+            <h2>İletişim</h2>
+
+            <form id="iletisimFormu">
+                <input type="text" id="adInput" placeholder="Adınız">
+                <input type="email" id="emailInput" placeholder="E-posta">
+                <textarea id="mesajInput" placeholder="Mesajınız"></textarea>
+                <button type="submit">Gönder</button>
+                <p id="formMesaji"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>2026 - Blogum</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

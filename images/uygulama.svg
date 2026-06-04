@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500">
+  <rect width="900" height="500" fill="#fffaf0"/>
+  <rect x="270" y="110" width="110" height="110" rx="22" fill="#ed8936"/>
+  <rect x="395" y="110" width="110" height="110" rx="22" fill="#4299e1"/>
+  <rect x="520" y="110" width="110" height="110" rx="22" fill="#48bb78"/>
+  <rect x="270" y="240" width="110" height="110" rx="22" fill="#9f7aea"/>
+  <rect x="395" y="240" width="110" height="110" rx="22" fill="#f56565"/>
+  <rect x="520" y="240" width="110" height="110" rx="22" fill="#38b2ac"/>
+  <circle cx="325" cy="165" r="22" fill="#ffffff"/>
+  <circle cx="450" cy="165" r="22" fill="#ffffff"/>
+  <circle cx="575" cy="165" r="22" fill="#ffffff"/>
+  <circle cx="325" cy="295" r="22" fill="#ffffff"/>
+  <circle cx="450" cy="295" r="22" fill="#ffffff"/>
+  <circle cx="575" cy="295" r="22" fill="#ffffff"/>
+  <text x="450" y="465" text-anchor="middle" font-family="Arial" font-size="24" fill="#c05621">Mobil Uygulamalar</text>
+</svg>

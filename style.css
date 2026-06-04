@@ -1,0 +1,193 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+.ust-alan {
+    background: linear-gradient(120deg, #2b6cb0, #63b3ed);
+    color: white;
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.ust-yazi h1 {
+    margin: 0;
+    font-size: 34px;
+}
+
+.ust-yazi p {
+    max-width: 650px;
+    margin: 12px auto;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 14px;
+    background-color: #2b6cb0;
+    color: white;
+}
+
+#temaButonu {
+    background-color: white;
+    color: #2b6cb0;
+    margin-top: 10px;
+}
+
+.menu {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 14px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+}
+
+.menu a {
+    color: #2b6cb0;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.sayfa {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+.giris-kutusu,
+.bilgi-kutusu {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.kontrol-alani {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.kontrol-alani input,
+.kontrol-alani select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.sayac {
+    font-weight: bold;
+}
+
+.blog-listesi {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.blog-karti {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.blog-karti img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    background-color: #e6f0fa;
+}
+
+.kart-icerik {
+    padding: 16px;
+}
+
+.kategori {
+    display: inline-block;
+    background-color: #ebf8ff;
+    color: #2b6cb0;
+    padding: 5px 8px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+.gizli {
+    display: none;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form input,
+form textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+form textarea {
+    height: 100px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #222;
+    color: white;
+    margin-top: 20px;
+}
+
+.koyu {
+    background-color: #1f2933;
+    color: #f4f4f4;
+}
+
+.koyu .menu,
+.koyu .giris-kutusu,
+.koyu .bilgi-kutusu,
+.koyu .blog-karti {
+    background-color: #2f3a46;
+}
+
+.koyu .menu a {
+    color: #90cdf4;
+}
+
+.koyu .kategori {
+    background-color: #1a365d;
+    color: #bee3f8;
+}
+
+@media (max-width: 700px) {
+    .menu {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .kontrol-alani {
+        flex-direction: column;
+    }
+
+    .blog-listesi {
+        grid-template-columns: 1fr;
+    }
+
+    .ust-yazi h1 {
+        font-size: 28px;
+    }
+}
